@@ -1,0 +1,97 @@
+/* NORTH · Familias profesionales de la Formación Profesional
+   Cada ciclo de FP pertenece a una familia. Aquí se explica de qué va cada
+   familia y en qué se puede trabajar, para estudiantes de Secundaria.
+   codigo: dos letras RIASEC orientativas (para ordenar por afinidad). */
+window.NORTH = window.NORTH || {};
+
+NORTH.familiasFP = {
+  'actividades-fisicas': { nombre: 'Actividades Físicas y Deportivas', codigo: 'SR',
+    deQueVa: 'El deporte, el ejercicio y las actividades en la naturaleza: enseñar, entrenar, guiar grupos y organizar actividades.',
+    trabajos: ['Monitor/a deportivo y de gimnasio', 'Guía de actividades en la naturaleza', 'Animación deportiva en hoteles'] },
+  'administracion': { nombre: 'Administración y Gestión', codigo: 'CE',
+    deQueVa: 'La gestión de una empresa u oficina: documentos, facturas, contabilidad, nóminas y atención al cliente.',
+    trabajos: ['Administrativo/a en empresas', 'Gestorías y asesorías', 'Contabilidad y recursos humanos'] },
+  'agraria': { nombre: 'Agraria', codigo: 'RI',
+    deQueVa: 'El campo, las plantas, los jardines, los animales y el cuidado del medio natural.',
+    trabajos: ['Jardinería y viveros', 'Agricultura y ganadería', 'Cuidado de espacios naturales'] },
+  'artes-graficas': { nombre: 'Artes Gráficas', codigo: 'AR',
+    deQueVa: 'El diseño y la producción de impresos: carteles, libros, envases y publicaciones digitales.',
+    trabajos: ['Diseño y maquetación', 'Imprentas', 'Producción editorial'] },
+  'artes-artesanias': { nombre: 'Artes y Artesanías', codigo: 'AR',
+    deQueVa: 'Oficios artísticos y artesanos, desde la joyería hasta los instrumentos musicales.',
+    trabajos: ['Talleres artesanos', 'Restauración', 'Trabajo por cuenta propia'] },
+  'comercio': { nombre: 'Comercio y Marketing', codigo: 'EC',
+    deQueVa: 'Vender, atender a clientes, organizar tiendas y almacenes, logística y marketing digital.',
+    trabajos: ['Dependiente/a y encargado/a de tienda', 'Logística y transporte de mercancías', 'Marketing y publicidad'] },
+  'edificacion': { nombre: 'Edificación y Obra Civil', codigo: 'RC',
+    deQueVa: 'Construir y reformar edificios y obras: planos, mediciones, organización de la obra y acabados.',
+    trabajos: ['Encargado/a de obra', 'Delineante y proyectos', 'Reformas y acabados'] },
+  'electricidad': { nombre: 'Electricidad y Electrónica', codigo: 'RI',
+    deQueVa: 'Instalaciones eléctricas, automatismos, telecomunicaciones y aparatos electrónicos.',
+    trabajos: ['Electricista', 'Instalador/a de telecomunicaciones', 'Mantenimiento electrónico'] },
+  'energia-agua': { nombre: 'Energía y Agua', codigo: 'RI',
+    deQueVa: 'Energías renovables, eficiencia energética y gestión del agua.',
+    trabajos: ['Instalaciones solares y eólicas', 'Eficiencia energética', 'Plantas de agua'] },
+  'fabricacion-mecanica': { nombre: 'Fabricación Mecánica', codigo: 'RC',
+    deQueVa: 'Fabricar piezas de metal: soldadura, mecanizado, máquinas y diseño de piezas.',
+    trabajos: ['Soldador/a', 'Mecanizado y tornería', 'Construcciones metálicas'] },
+  'hosteleria-turismo': { nombre: 'Hostelería y Turismo', codigo: 'ES',
+    deQueVa: 'Cocina, restaurantes, hoteles, agencias de viajes y atención a turistas: un sector clave en Gran Canaria.',
+    trabajos: ['Cocinero/a y pastelero/a', 'Camarero/a y sumiller', 'Recepción de hotel y guía turístico/a'] },
+  'imagen-personal': { nombre: 'Imagen Personal', codigo: 'AS',
+    deQueVa: 'Peluquería, estética, maquillaje y bienestar.',
+    trabajos: ['Peluquero/a', 'Esteticista', 'Maquillaje para espectáculos'] },
+  'imagen-sonido': { nombre: 'Imagen y Sonido', codigo: 'AI',
+    deQueVa: 'Cine, televisión, radio, fotografía, sonido, animación y videojuegos.',
+    trabajos: ['Cámara y montaje de vídeo', 'Técnico/a de sonido', 'Animación 3D y videojuegos'] },
+  'industrias-alimentarias': { nombre: 'Industrias Alimentarias', codigo: 'RC',
+    deQueVa: 'Elaborar y controlar alimentos y bebidas en fábricas y obradores.',
+    trabajos: ['Panadería y pastelería industrial', 'Control de calidad de alimentos', 'Industria de bebidas'] },
+  'informatica': { nombre: 'Informática y Comunicaciones', codigo: 'IC',
+    deQueVa: 'Ordenadores, redes, programación de aplicaciones y webs, y ciberseguridad.',
+    trabajos: ['Técnico/a informático/a', 'Programador/a de webs y apps', 'Administrador/a de redes'] },
+  'instalacion-mantenimiento': { nombre: 'Instalación y Mantenimiento', codigo: 'RI',
+    deQueVa: 'Montar y mantener instalaciones: climatización, frío, fontanería y maquinaria industrial.',
+    trabajos: ['Técnico/a de climatización y frío', 'Mantenimiento industrial', 'Fontanería y calefacción'] },
+  'madera': { nombre: 'Madera, Mueble y Corcho', codigo: 'RA',
+    deQueVa: 'Carpintería y fabricación de muebles, desde el diseño hasta el montaje.',
+    trabajos: ['Carpintero/a', 'Fabricación de muebles', 'Montaje de interiores'] },
+  'maritimo-pesquera': { nombre: 'Marítimo-Pesquera', codigo: 'RE',
+    deQueVa: 'El trabajo en el mar: navegación, pesca, buceo, acuicultura y mantenimiento de barcos.',
+    trabajos: ['Tripulante y patrón de barco', 'Acuicultura', 'Buceo profesional'] },
+  'quimica': { nombre: 'Química', codigo: 'IC',
+    deQueVa: 'Laboratorios y plantas químicas: análisis, control de calidad y fabricación de productos.',
+    trabajos: ['Técnico/a de laboratorio', 'Control de calidad', 'Industria química y farmacéutica'] },
+  'sanidad': { nombre: 'Sanidad', codigo: 'SI',
+    deQueVa: 'Ayudar a cuidar la salud: cuidados a pacientes, laboratorio, radiología, farmacia, emergencias o higiene dental.',
+    trabajos: ['Técnico/a en cuidados de enfermería', 'Técnico/a de laboratorio o radiología', 'Técnico/a en emergencias sanitarias'] },
+  'seguridad-medioambiente': { nombre: 'Seguridad y Medio Ambiente', codigo: 'RS',
+    deQueVa: 'Emergencias, protección civil, prevención de riesgos y cuidado del medio ambiente.',
+    trabajos: ['Emergencias y protección civil', 'Control ambiental', 'Prevención de riesgos'] },
+  'socioculturales': { nombre: 'Servicios Socioculturales y a la Comunidad', codigo: 'SA',
+    deQueVa: 'Trabajar con personas: educación infantil, integración social, animación, igualdad y atención a la dependencia.',
+    trabajos: ['Educador/a infantil', 'Integrador/a social', 'Animador/a sociocultural y de tiempo libre'] },
+  'textil': { nombre: 'Textil, Confección y Piel', codigo: 'AR',
+    deQueVa: 'Moda y confección: patrones, costura, vestuario para espectáculos.',
+    trabajos: ['Patronista y confección', 'Vestuario de teatro y cine', 'Arreglos y tienda propia'] },
+  'transporte-vehiculos': { nombre: 'Transporte y Mantenimiento de Vehículos', codigo: 'RC',
+    deQueVa: 'Reparar y mantener coches, motos, camiones, barcos de recreo y aviones.',
+    trabajos: ['Mecánico/a de vehículos', 'Carrocería y pintura', 'Mantenimiento de aeronaves'] },
+  'vidrio-ceramica': { nombre: 'Vidrio y Cerámica', codigo: 'RA',
+    deQueVa: 'Fabricar y decorar piezas de vidrio y cerámica.',
+    trabajos: ['Industria cerámica', 'Talleres artesanos'] },
+  'industrias-extractivas': { nombre: 'Industrias Extractivas', codigo: 'RC',
+    deQueVa: 'Extraer y trabajar la piedra y otros materiales del terreno.',
+    trabajos: ['Canteras', 'Trabajo de la piedra'] }
+};
+
+/* Qué supone cada nivel de FP */
+NORTH.nivelesFP = {
+  CFGB: { nombre: 'Grado básico', anos: 2, acceso: 'Tener 15 a 17 años y propuesta del equipo docente. Da el título de ESO si se aprueban todos los módulos.' },
+  CFGM: { nombre: 'Grado medio', anos: 2, acceso: 'Título de ESO, título de grado básico o prueba de acceso. Da el título de Técnico/a.' },
+  CFGS: { nombre: 'Grado superior', anos: 2, acceso: 'Bachillerato, título de Técnico/a (grado medio) o prueba de acceso. Da el título de Técnico/a Superior y permite entrar en la universidad.' }
+};
+
+/* Lista de ciclos con sus centros. Se rellena a partir de la
+   planificación oficial de FP de Gran Canaria 2026-2027 (ver ciclos_fp.js). */
+NORTH.ciclosFP = NORTH.ciclosFP || [];
